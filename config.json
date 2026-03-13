@@ -1,0 +1,17 @@
+[
+  {
+    "name": "My Website",
+    "url": "https://example.com",
+    "expected_status": 200
+  },
+  {
+    "name": "API Server",
+    "url": "https://httpbin.org/status/200",
+    "expected_status": 200
+  },
+  {
+    "name": "GitHub",
+    "url": "https://github.com",
+    "expected_status": 200
+  }
+]
